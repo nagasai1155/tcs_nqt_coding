@@ -24,7 +24,7 @@ int findlcm(int n1,int n2){//tc:o(n) whre n is the min(n1,n2)
 
     
 }
-
+//use predefined lcm(n,m) tc:O(log min(n,m))
 
 int main(){
 

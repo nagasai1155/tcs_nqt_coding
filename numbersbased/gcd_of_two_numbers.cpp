@@ -1,6 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+//use predefined __gcd(); tc:O(log min(n,m))
 
 // GCD of 10 and 20
 
