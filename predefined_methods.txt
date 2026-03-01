@@ -1,0 +1,14 @@
+floor(4.7)=>4 
+round(4.3)=>4
+lround(4.5)=>5
+ceil(4.3)=>5(rounds up)
+abs(-4)=>4;
+sqrt(16)=>4
+
+isdigit('4')=>true
+isalpha('c')=>true
+stoi=>string to integer
+to_string(123)=>integer to string
+__gcd(10,20)
+lcm(2,4)
+static_cast<int>(4.5)=>4 type conversion

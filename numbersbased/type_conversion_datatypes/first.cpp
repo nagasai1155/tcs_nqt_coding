@@ -12,4 +12,7 @@ int main(){
     cout<<a2<<endl;
     long long a3 = (long long) a;
     cout<<a3<<endl;
+
+    char a111='0';
+    cout<<(int) a111;
 }

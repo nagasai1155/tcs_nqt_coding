@@ -35,7 +35,7 @@ string optimal_Reverse(string & s){//tc:o(n) sc:O(1)
     int j=s.length()-1;
 
     while(i<j){
-        swaps(s[i],s[j]);
+        swap(s[i],s[j]);
         i++;
         j--;
     }
