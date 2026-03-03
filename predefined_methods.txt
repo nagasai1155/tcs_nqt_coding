@@ -12,3 +12,7 @@ to_string(123)=>integer to string
 __gcd(10,20)
 lcm(2,4)
 static_cast<int>(4.5)=>4 type conversion
+
+find() to return the first ocrrerence
+
+accumulate(start,end,initialval)->to find the sum of all elements ina array
