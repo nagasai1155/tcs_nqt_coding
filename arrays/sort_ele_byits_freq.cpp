@@ -43,6 +43,25 @@ void sortt1(vector<int> &arr){
         }
     }
 }
+
+void sortt2(vector<int> &arr){
+    int n =arr.size();
+    map<int,int>mpp;
+    for(int num:arr){
+        mpp[num]++;
+    }
+    vector<pair<int,int>> order;
+    for(auto it:mpp){
+        order.push_back({it.second,it.first});
+    }
+    sort(order.begin(),order.end(),greater<pair<int,int>>());
+    for(auto p:order){
+        for(int i=0;i<p.first;i++){
+            cout<<p.second<<" ";
+        }
+    }
+}
+
 int main(){
     int n;
     cin>>n;
@@ -51,5 +70,5 @@ int main(){
     for(int i=0;i<n;i++){
         cin>>arr[i];
     }
-    sortt1(arr);
+    sortt2(arr);
 }
