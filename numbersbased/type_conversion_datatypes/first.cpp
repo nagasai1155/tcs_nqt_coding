@@ -14,5 +14,9 @@ int main(){
     cout<<a3<<endl;
 
     char a111='0';
-    cout<<(int) a111;
+    cout<<(int) a111<<endl;
+    char na='a';
+    cout<<(int)na<<endl;
+    char an='A';
+    cout<<(int) an<<endl;
 }

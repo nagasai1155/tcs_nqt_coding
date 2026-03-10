@@ -18,7 +18,7 @@ bool check(int n){
 }
 
 int main(){
-    int n = 71;
+    int n = 5;
    bool ans= check(n);
    if(ans){
     cout<<"automorphic"<<endl;

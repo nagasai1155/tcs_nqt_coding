@@ -24,6 +24,24 @@ using namespace std;
 //lround(z)=>3;
 //ceil(z)=>4
 //floor(z)=>3
+bool checkArmstrong(int n){
+    int dup=n;
+    int digits=0;
+    int temp =n;
+    int sum=0;
+    while(temp >0){
+        digits++;
+        temp = temp/10;
+    }
+    //or
+    digits=to_string(temp).length();
+    while(temp >0){
+        int ld=temp %10;
+        sum +=lround(pow(ld,digits));
+        temp =temp/10;
+    }
+    return sum==dup;
+}
 
 class Solution{
     public:

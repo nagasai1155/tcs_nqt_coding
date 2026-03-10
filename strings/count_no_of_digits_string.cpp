@@ -23,9 +23,9 @@ int sum_of_digits(string &s){
 
 int main(){
     string str="2na3g4a8";
-    string str2="19821";
-   int res= count_digits(str);
-   int res1=sum_of_digits(str2);
+    string str2="1100";
+   //int res= count_digits(str);
+  int res1=sum_of_digits(str2);
    cout<<res1<<endl;
    //cout<<res<<endl;
 }

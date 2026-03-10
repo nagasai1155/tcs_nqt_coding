@@ -31,6 +31,6 @@ void solve1(string &s){
 
 int main()
 {
-    string str="hello word";
+    string str=" hello word";
     solve1(str);
 }

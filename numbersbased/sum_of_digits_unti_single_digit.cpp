@@ -3,7 +3,7 @@ using namespace std;
 
 //sum of digtis of an number until it becoame singl unit or single digit then return that single digit
 
-int sumof(int n){//tc:o(d*n);sc:o(1)
+int sumof(int &n){//tc:o(d*n);sc:o(1)
 
     int sum=0;
     
@@ -34,7 +34,7 @@ int sumof(int n){//tc:o(d*n);sc:o(1)
 int main(){
   
     int n=529;
-   int ans= addDigits(n);
+   int ans= sumof(n);
    cout<<ans;
        
 }

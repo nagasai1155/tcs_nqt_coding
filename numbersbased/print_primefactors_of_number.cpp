@@ -34,7 +34,10 @@ int main(){
     int n =35;
      
    vector<int> ans= printPrimefactors(n);
+   bool check=false;
    for(int ele:ans){
-    cout<<ele<<",";
+    if(check) cout<<",";
+    cout<<ele;
+    check=true;
    }
 }
