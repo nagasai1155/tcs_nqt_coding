@@ -5,7 +5,7 @@ vector<int> removeDupUnsorted(vector<int> &arr){//tc:o(n) and sc:o(1)
     vector<int> result;
     unordered_map<int,bool>mpp;
     for(int c:arr){
-        if(!mpp[c]){
+        if(mpp[c]==false){
             result.push_back(c);
             mpp[c]=true;
         }

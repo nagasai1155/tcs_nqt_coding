@@ -4,8 +4,7 @@ using namespace std;
 //linear search tc:O(n) 
 int searcharr(vector<int> & arr,int target){
     int n = arr.size();
-    for(int i=0
-        ;i<n;i++){
+    for(int i=0;i<n;i++){
         if(arr[i]==target){
             return i;
 
