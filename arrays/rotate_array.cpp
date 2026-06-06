@@ -5,6 +5,7 @@ using namespace std;
 void rotateright(vector<int> &arr,int k){
     int n = arr.size();
     k = k%n;
+    //vector<int> ={1,2,3,4}
 
     reverse(arr.begin(),arr.end());
     reverse(arr.begin(),arr.begin()+k);
